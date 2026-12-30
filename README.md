@@ -2,8 +2,6 @@
 
 A desktop digital photobooth built with Python, OpenCV, Pillow, and Tkinter. It brings analog camera aesthetics, 35mm film strips, Polaroid developing effects, and an iconic *Silent Hill 2*-inspired red monochrome save-screen filter together in a single interface.
 
-![Screenshot](screenshots/silent_hill_demo.jpg)
-
 ## Features
 
 * **Capture Modes:** Single Photo, 4-Photo Vertical Strip, 2×2 Grid, and Double Exposure.
@@ -23,5 +21,5 @@ A desktop digital photobooth built with Python, OpenCV, Pillow, and Tkinter. It 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/emirfirinci/photobooth-pro.git](https://github.com/emirfirinci/photobooth-pro.git)
-   cd photobooth-pro
+   git clone [https://github.com/emirfirinci/photobooth.git](https://github.com/emirfirinci/photobooth.git)
+   cd photobooth
